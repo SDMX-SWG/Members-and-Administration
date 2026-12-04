@@ -39,6 +39,7 @@ Ole Sorenson|European Central Bank
 Ioulia Sementchouk|Food and Agriculture Organization
 Galya Stateva|Eurostat
 Kamel Abdellaoui|African Development Bank
+Gulden Zhaksylyk|National Bank of Kazakhstan
 
 
 
