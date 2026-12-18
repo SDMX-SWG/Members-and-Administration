@@ -60,8 +60,8 @@ Hybrid governance is more effort than the distributed scenario and less effort t
 
 The table below compares the three scenarios with numbers based on the example artefacts described above.
 
-| Scenario | DSDs | New local code added | Local code removed | Best for |
-|----|----|----|----|----|
-| Autonomous governance | 4 | only local DSD is aware | New major version of local DSD and code list,<br>central and other local DSDs are not aware | No formal relationship between agencies<br>No need for data integration |
-| Distributed governance | 1 | central DSD is aware | central DSD is not aware, <br>new major version needed by central maintenance agency | Formal relationship between agencies<br>Need for global data integration |
-| Hybrid goverance | 2 | central DSD is not aware,<br>local DSD is aware | central DSD is not aware,<br>new major version of local DSD needed | Formal relationship between local agencies but not with central agency<br>Need for local data integration |
+| Scenario | DSDs | New local code added | Local code removed | New agency DAVE comes in | Best for |
+|----|----|----|----|----|----|
+| Autonomous governance | 4 | only local DSD is aware | New major version of local DSD and code list,<br>central and other local DSDs are not aware | DAVE creates their DSD and code list<br>Others are not aware | No formal relationship between agencies<br>No need for data integration |
+| Distributed governance | 1 | central DSD is aware | central DSD is not aware, <br>new major version needed by central maintenance agency | Central agency creates new minor code list inheriting also from DAVE:CL_SERIES(1.0+.0). Central DSD is now also aware of DAVE codes. Minor change works, since only codes are added. | Formal relationship between agencies<br>Need for global data integration |
+| Hybrid goverance | 2 | central DSD is not aware,<br>local DSD is aware | central DSD is not aware,<br>new major version of local DSD needed | DAVE agrees with ALICE, otherwise same as distributed governance. | Formal relationship between local agencies but not with central agency<br>Need for local data integration |
