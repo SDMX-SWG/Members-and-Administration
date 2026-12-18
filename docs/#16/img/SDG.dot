@@ -1,0 +1,64 @@
+digraph SDG { rankdir=LR;
+
+
+"SDMXSWG.EXAMPLES:SDG(1.0.0)":FREQ -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":FREQ [label="2.0+.0"];
+"SDMXSWG.EXAMPLES:SDG(1.0.0)":REF_AREA -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":REF_AREA [label="2.0+.0"];
+"SDMXSWG.EXAMPLES:SDG(1.0.0)":TIME_PERIOD -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":TIME_PERIOD [label="2.0+.0"];
+"SDMXSWG.EXAMPLES:SDG(1.0.0)":OBS_VALUE -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":OBS_VALUE [label="2.0+.0"];
+"SDMXSWG.EXAMPLES:SDG(1.0.0)":SERIES -> "SDMXSWG.EXAMPLES:SDG_CONCEPTS(1.0.0)":SERIES [label="1.0+.0"];
+"SDMXSWG.EXAMPLES:SDG_CONCEPTS(1.0.0)":SERIES -> "SDMXSWG.EXAMPLES:CL_SERIES(1.0.0)" [label="1.0+.0"];
+
+"SDMX:AGENCIES(1.0)" [
+    shape=Mrecord,
+    label="Agency Scheme
+        ||{SDMX|AGENCIES|(1.0)}
+        ||SDMX \nSDMx root agency
+        |{SDMXSWG \nSDMx Statistical Working Group|SDMXSWG.EXAMPLES \nSDMx Statistical Working Group Examples}
+        |{ALICE \nAgency in country A
+        |BOB \nAgency in country B
+        |CHARLIE \nAgency in country C}
+    "
+];
+
+"SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)" [
+    shape=Mrecord,
+    label="Concept Scheme
+        ||{SDMX|CROSS_DOMAIN_CONCEPTS|(2.0.0)}
+        ||<FREQ> FREQ \nFrequency \nSDMX:CL_FREQ(2.1+.0)
+        |<REF_AREA> REF_AREA \nReference area \nSDMX:CL_AREA(2.0+.1)
+        |<TIME_PERIOD> TIME_PERIOD \nTime period \nObservationalTimePeriod
+        |<OBS_VALUE> OBS_VALUE \nObservation value \nDouble
+    "
+];
+
+"SDMXSWG.EXAMPLES:SDG_CONCEPTS(1.0.0)" [
+    shape=Mrecord,
+    label="Concept Scheme
+        ||{SDMXSWG.EXAMPLES|SDG_CONCEPTS|(1.0.0)}
+        ||<SERIES> SERIES \nSDG Series \nSDMXSWG.EXAMPLES:CL_SERIES(1.0+.0)
+    "
+];
+
+"SDMXSWG.EXAMPLES:CL_SERIES(1.0.0)" [
+    shape=Mrecord,
+    label="Code List
+        ||{SDMXSWG.EXAMPLES|CL_SERIES|(1.0.0)}
+        ||{SI_POV_DAY1|Proportion of population below international poverty line [1.1.1]}
+        |{SN_ITK_DEFCN|Number of undernourish people [2.1.1]}
+        |{SH_STA_MORT|Maternal mortality ratio [3.1.1]}
+    "
+];
+
+"SDMXSWG.EXAMPLES:SDG(1.0.0)" [
+    shape=Mrecord,
+    label="Data Structure Definition
+        ||{SDMXSWG.EXAMPLES|SDG|(1.0.0)}
+        ||{<FREQ> Dim - FREQ}
+        |{<REF_AREA> Dim - REF_AREA}
+        |{<SERIES> Dim - SERIES}
+        |{<TIME_PERIOD> Dim - TIME_PERIOD}
+        |{<OBS_VALUE> Mea - OBS_VALUE}
+    "
+];
+
+}
