@@ -168,37 +168,44 @@
 <!-- SDMXSWG.EXAMPLES:CL_SERIES(1.0.0) -->
 <g id="node5" class="node">
 <title>SDMXSWG.EXAMPLES:CL_SERIES(1.0.0)</title>
-<path fill="none" stroke="black" d="M782.5,-546.5C782.5,-546.5 1230.75,-546.5 1230.75,-546.5 1236.75,-546.5 1242.75,-552.5 1242.75,-558.5 1242.75,-558.5 1242.75,-706 1242.75,-706 1242.75,-712 1236.75,-718 1230.75,-718 1230.75,-718 782.5,-718 782.5,-718 776.5,-718 770.5,-712 770.5,-706 770.5,-706 770.5,-558.5 770.5,-558.5 770.5,-552.5 776.5,-546.5 782.5,-546.5"/>
-<text xml:space="preserve" text-anchor="middle" x="1006.62" y="-700.7" font-family="Times New Roman,serif" font-size="14.00">Code List</text>
-<polyline fill="none" stroke="black" points="770.5,-693.5 1242.75,-693.5"/>
-<text xml:space="preserve" text-anchor="middle" x="1006.62" y="-676.2" font-family="Times New Roman,serif" font-size="14.00"> </text>
-<polyline fill="none" stroke="black" points="770.5,-669 1242.75,-669"/>
-<text xml:space="preserve" text-anchor="middle" x="880.12" y="-651.7" font-family="Times New Roman,serif" font-size="14.00">SDMXSWG.EXAMPLES</text>
-<polyline fill="none" stroke="black" points="989.75,-644.5 989.75,-669"/>
-<text xml:space="preserve" text-anchor="middle" x="1060.75" y="-651.7" font-family="Times New Roman,serif" font-size="14.00">CL_SERIES</text>
-<polyline fill="none" stroke="black" points="1131.75,-644.5 1131.75,-669"/>
-<text xml:space="preserve" text-anchor="middle" x="1187.12" y="-651.7" font-family="Times New Roman,serif" font-size="14.00">(1.0.0)</text>
-<polyline fill="none" stroke="black" points="770.5,-644.5 1242.75,-644.5"/>
-<text xml:space="preserve" text-anchor="middle" x="1006.62" y="-627.2" font-family="Times New Roman,serif" font-size="14.00"> </text>
-<polyline fill="none" stroke="black" points="770.5,-620 1242.75,-620"/>
-<text xml:space="preserve" text-anchor="middle" x="822.38" y="-602.7" font-family="Times New Roman,serif" font-size="14.00">SI_POV_DAY1</text>
-<polyline fill="none" stroke="black" points="874.25,-595.5 874.25,-620"/>
-<text xml:space="preserve" text-anchor="middle" x="1058.5" y="-602.7" font-family="Times New Roman,serif" font-size="14.00">Proportion of population below international poverty line [1.1.1]</text>
-<polyline fill="none" stroke="black" points="770.5,-595.5 1242.75,-595.5"/>
-<text xml:space="preserve" text-anchor="middle" x="858.75" y="-578.2" font-family="Times New Roman,serif" font-size="14.00">SN_ITK_DEFCN</text>
-<polyline fill="none" stroke="black" points="947,-571 947,-595.5"/>
-<text xml:space="preserve" text-anchor="middle" x="1094.62" y="-578.2" font-family="Times New Roman,serif" font-size="14.00">Number of undernourish people [2.1.1]</text>
-<polyline fill="none" stroke="black" points="770.5,-571 1242.75,-571"/>
-<text xml:space="preserve" text-anchor="middle" x="868.75" y="-553.7" font-family="Times New Roman,serif" font-size="14.00">SH_STA_MORT</text>
-<polyline fill="none" stroke="black" points="967,-546.5 967,-571"/>
-<text xml:space="preserve" text-anchor="middle" x="1104.75" y="-553.7" font-family="Times New Roman,serif" font-size="14.00">Maternal mortality ratio [3.1.1]</text>
+<path fill="none" stroke="black" d="M782.5,-244.5C782.5,-244.5 1230.75,-244.5 1230.75,-244.5 1236.75,-244.5 1242.75,-250.5 1242.75,-256.5 1242.75,-256.5 1242.75,-404 1242.75,-404 1242.75,-410 1236.75,-416 1230.75,-416 1230.75,-416 782.5,-416 782.5,-416 776.5,-416 770.5,-410 770.5,-404 770.5,-404 770.5,-256.5 770.5,-256.5 770.5,-250.5 776.5,-244.5 782.5,-244.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1006.62" y="-398.7" font-family="Times New Roman,serif" font-size="14.00">Code List</text>
+<polyline fill="none" stroke="black" points="770.5,-391.5 1242.75,-391.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1006.62" y="-374.2" font-family="Times New Roman,serif" font-size="14.00"> </text>
+<polyline fill="none" stroke="black" points="770.5,-367 1242.75,-367"/>
+<text xml:space="preserve" text-anchor="middle" x="880.12" y="-349.7" font-family="Times New Roman,serif" font-size="14.00">SDMXSWG.EXAMPLES</text>
+<polyline fill="none" stroke="black" points="989.75,-342.5 989.75,-367"/>
+<text xml:space="preserve" text-anchor="middle" x="1060.75" y="-349.7" font-family="Times New Roman,serif" font-size="14.00">CL_SERIES</text>
+<polyline fill="none" stroke="black" points="1131.75,-342.5 1131.75,-367"/>
+<text xml:space="preserve" text-anchor="middle" x="1187.12" y="-349.7" font-family="Times New Roman,serif" font-size="14.00">(1.0.0)</text>
+<polyline fill="none" stroke="black" points="770.5,-342.5 1242.75,-342.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1006.62" y="-325.2" font-family="Times New Roman,serif" font-size="14.00"> </text>
+<polyline fill="none" stroke="black" points="770.5,-318 1242.75,-318"/>
+<text xml:space="preserve" text-anchor="middle" x="822.38" y="-300.7" font-family="Times New Roman,serif" font-size="14.00">SI_POV_DAY1</text>
+<polyline fill="none" stroke="black" points="874.25,-293.5 874.25,-318"/>
+<text xml:space="preserve" text-anchor="middle" x="1058.5" y="-300.7" font-family="Times New Roman,serif" font-size="14.00">Proportion of population below international poverty line [1.1.1]</text>
+<polyline fill="none" stroke="black" points="770.5,-293.5 1242.75,-293.5"/>
+<text xml:space="preserve" text-anchor="middle" x="858.75" y="-276.2" font-family="Times New Roman,serif" font-size="14.00">SN_ITK_DEFCN</text>
+<polyline fill="none" stroke="black" points="947,-269 947,-293.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1094.62" y="-276.2" font-family="Times New Roman,serif" font-size="14.00">Number of undernourish people [2.1.1]</text>
+<polyline fill="none" stroke="black" points="770.5,-269 1242.75,-269"/>
+<text xml:space="preserve" text-anchor="middle" x="868.75" y="-251.7" font-family="Times New Roman,serif" font-size="14.00">SH_STA_MORT</text>
+<polyline fill="none" stroke="black" points="967,-244.5 967,-269"/>
+<text xml:space="preserve" text-anchor="middle" x="1104.75" y="-251.7" font-family="Times New Roman,serif" font-size="14.00">Maternal mortality ratio [3.1.1]</text>
 </g>
 <!-- ALICE:CL_SERIES(1.0.0)&#45;&gt;SDMXSWG.EXAMPLES:CL_SERIES(1.0.0) -->
 <g id="edge7" class="edge">
 <title>ALICE:CL_SERIES(1.0.0)&#45;&gt;SDMXSWG.EXAMPLES:CL_SERIES(1.0.0)</title>
-<path fill="none" stroke="black" d="M699,-632.25C718.57,-632.25 738.75,-632.25 758.98,-632.25"/>
-<polygon fill="black" stroke="black" points="758.7,-635.75 768.7,-632.25 758.7,-628.75 758.7,-635.75"/>
-<text xml:space="preserve" text-anchor="middle" x="734.5" y="-635.45" font-family="Times New Roman,serif" font-size="14.00">1.0+.0</text>
+<path fill="none" stroke="black" d="M699,-521.73C751.32,-489.05 808.01,-453.65 858.25,-422.28"/>
+<polygon fill="black" stroke="black" points="859.97,-425.33 866.6,-417.06 856.26,-419.39 859.97,-425.33"/>
+<text xml:space="preserve" text-anchor="middle" x="734.5" y="-511.5" font-family="Times New Roman,serif" font-size="14.00">1.0+.0</text>
+</g>
+<!-- SDMXSWG.EXAMPLES:SDG_CONCEPTS(1.0.0)&#45;&gt;SDMXSWG.EXAMPLES:CL_SERIES(1.0.0) -->
+<g id="edge8" class="edge">
+<title>SDMXSWG.EXAMPLES:SDG_CONCEPTS(1.0.0):SERIES&#45;&gt;SDMXSWG.EXAMPLES:CL_SERIES(1.0.0)</title>
+<path fill="none" stroke="black" d="M688.88,-29.25C810.07,-29.25 903.36,-146.48 956.37,-234.62"/>
+<polygon fill="black" stroke="black" points="953.29,-236.27 961.39,-243.1 959.31,-232.71 953.29,-236.27"/>
+<text xml:space="preserve" text-anchor="middle" x="734.5" y="-40.88" font-family="Times New Roman,serif" font-size="14.00">1.0+.0</text>
 </g>
 <!-- SDMXSWG.EXAMPLES:SDG(1.0.0) -->
 <g id="node6" class="node">

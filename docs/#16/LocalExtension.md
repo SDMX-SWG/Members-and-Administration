@@ -48,7 +48,7 @@ The main advantage is that there is only a single global DSD that works with all
 
 ## Hybrid scenario
 
-Hybrid scenarios are possible. For instance ALICE, BOB, and CHARLIE might agree to cooperate on the local extensions. ALICE agrees to be the coordinator of the group and creates a DSD in the same way the central maintenance agency would create the DSD by referencing their own extension plus the code lists maointained by BOB and CHARLIE.
+Hybrid scenarios are possible. For instance ALICE, BOB, and CHARLIE might agree to cooperate on the local extensions. ALICE agrees to be the coordinator of the group and creates a DSD in the same way the central maintenance agency would create the DSD by referencing their own extension plus the code lists maintained by BOB and CHARLIE.
 
 ![Hybrid governance result](img/Hybrid.svg)
 
