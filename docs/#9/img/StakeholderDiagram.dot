@@ -1,0 +1,71 @@
+digraph StakeholderDiagram {
+    rankdir=TB;
+
+    ReportingSystem -> CollectionSystem [label="dataset"];
+
+    SdmxSwg -> CrossDomainArtefacts [label="maintains"];
+    DomainArtefacts -> CrossDomainArtefacts [label="reference"];
+
+    ReportingSystem -> DomainArtefacts [label="maps to" style=dotted];
+    DomainArtefacts -> CollectionSystem [label="maps to" style=dotted];
+
+
+    subgraph cluster_SdmxOrganisations {
+        label="SDMx Organisations";
+        bgcolor="floralwhite";
+
+        SdmxSwg [
+            shape=house,
+            label="SDMx SWG"
+        ];
+
+        CrossDomainArtefacts [
+            label="Cross-domain artefacts"
+        ];
+    }
+
+    // Domain design organisations
+    subgraph cluster_DomainOrganisations {
+        label="Domain Design Organisations";
+        bgcolor="floralwhite";
+
+        // References for design
+        OwnershipGroup -> MaintenanceAgency [label="mandates"];
+        MaintenanceAgency -> DomainArtefacts [label="maintains"];
+
+        OwnershipGroup [
+            shape=house,
+            label="Ownership Group"
+        ];
+
+        MaintenanceAgency [
+            shape=house,
+            label="Maintenance Agency"
+        ];
+
+        DomainArtefacts;
+
+    }
+
+    // Implementation organisations
+    subgraph cluster_DataProvider {
+        label="Data Provider";
+        bgcolor="floralwhite";
+
+        ReportingSystem [
+            shape=cylinder,
+            label="Reporting system"
+        ];
+    }
+
+    subgraph cluster_DataConsumer {
+        label="Data Consumer";
+        bgcolor="floralwhite";
+
+        CollectionSystem [
+            shape=cylinder,
+            label="Collection system"
+        ];
+    }
+
+}
