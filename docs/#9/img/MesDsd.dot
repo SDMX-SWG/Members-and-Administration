@@ -61,14 +61,17 @@ digraph MesDsd { rankdir=LR;
         |{<OBS_VALUE> Mea - OBS_VALUE}
         |{<UNIT_MEASURE> Att(obs) - UNIT_MEASURE}
     "
-    //TODO: discuss with OECD how unit of measure should be represented in the example
 ];
 
-noteMESDSD -> "SDMXSWG.EXAMPLES:MES(1.0.0)" [style=dashed, arrowhead=none];
-{ rank=same; noteMESDSD; "SDMXSWG.EXAMPLES:MES(1.0.0)" }
+// DOT does not allow same rank for connected nodes. Thus the connection is disabled until that is solved. 
+// Since the diagram is small, the same rank should in most cases position the nodes together.
+// TODO: We'll look into it again if it doesn't lead to the expexted result in the SVG file
+// noteMESDSD -> "SDMXSWG.EXAMPLES:MES(1.0.0)" [style=dashed, arrowhead=none];
+{ rank=same; noteMESDSD; "SDMXSWG.EXAMPLES:MES(1.0.0)" };
 noteMESDSD [
     shape=note, style=filled, fillcolor=lightyellow,
-    label="<discuss with OECD how unit of measure \nshould be represented in the example"
-]
+    label="discuss with OECD how unit of measure \nshould be represented in the example"
+    //TODO: discuss with OECD how unit of measure should be represented in the example
+];
 
 }

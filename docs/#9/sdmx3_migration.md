@@ -40,7 +40,7 @@ For the purpose of the review, a simplified version of a macro-economic DSD is u
 
 ![Smplified MES DSD](img/MesDsd.svg)
 
-The agency SDMXSWG.EXAMPLES is playing the role of maintenance agency for all domain artefacts. The picture above shows the initial design based on best practises for re-use assuming that cross-domain artefacts are available semantically versioned. For the user stories only the code lists CL_AREA (cross-domain) and CL_STO (domain specific) are looked at. Other code lists behave likewise.
+The agency SDMXSWG.EXAMPLES is playing the role of maintenance agency for all domain artefacts. The picture above shows the initial design based on best practises for re-use assuming that cross-domain artefacts are available semantically versioned. For the user stories only the code lists CL_AREA (cross-domain) and CL_STO (domain specific) are looked at. Other code lists behave likewise. In case the model is stored in SDMX 2.1, the wild card references are not available. Semantic version are still possible, but version numbers are fixed. This is largely the approach followed so far for the current MES global DSDs. Note that the MES glibal DSDs started with 2-segment version numbers (which are not compatible with semantic versioning) and moved to the semantic versioning approach for changed artefacts in recent years. Thus, the versioning of the current models is not fully consistent over time. This is ignored for this paper, since we rather look into future design options here.
 
 ### User stories
 
@@ -72,19 +72,56 @@ The hybrid approach is defined as a target approach, since it is not realistic t
 
 ### MA-1: add a new code to a domain code list
 
-xxx
+Requirement: a new STO code is needed in the DSD. Expected outcome (version numbers removed from here, since they might differ by approach used):
+
+![Expected outcome MA-1](img/MesDsd_MA-1.svg)
+
+From a business perspective, the new code *K3* needs to be added to the domain code list. This should be visible in the representation of the concept in the concept scheme and consequently be allowed to be reported in a dataset using the MES DSD.
+
+#### Implementation in SDMX 3
+
+When using SDMX 3 with semantic versioning and wildcard referencing as shows in the initial example, the implementation is quite straing forward. In fact, the code list is the only artefact to be updated.
+
+![Expected outcome MA-1](img/MesDsd_MA-1_3.svg)
+
+The new code is added, which leads to a new version number of the code list from 1.0.0 to 1.1.0. Since that is a minor version change and the concept scheme inherits minor version changes on the code list (refernce 1.==0+==.0), the concept scheme does not need to be modified. It will automatically resolve to the new version number 1.1.0. As a consequence, also the DSD remains the same and SDMX 3 datasets using the DSD from now on can use the code *K3* in the STO dimension.
+
+![Workflow MA-1 SDMX 3](img/Workflow_MA-1_3.svg)
+
+Note that for the wildcard references to resolve correctly, the SDMx registry needs to be available at runtime. Offline copies of the DSD might be outdated and caches will need to be refreshed.
+
+### Implementation in SDMX 2.1
+
+In SDMX 2.1 the semantic versions are allowed, but the wildcard references are not. Thus the initial model is actually not using the minor version inheritance. Since global DSDs are always versioned, the exact version numbers need to be provided for reference. The model before the change looks thus as follows:
+
+![Original data model in SDMX 2.1](img/MesDsd_MA-1_2.1_before.svg)
+
+Note that all version numbers are fixed. Thus the workflow isslightly more complex for the maintanance agency, since several artefacts will need to be updated.
+In case those artefacts are related to multiple maintenance agencies, there is a dependy chanin tu update artefacts in the right oder until the new code will finally be visible in the DSD. The workflow in that case would be:
+
+![Workflow MA-1 SDMX 2.1](img/Workflow_MA-1_2.1.svg)
+
+Afterwards the model has 3 updated artefacts with new version numbers:
+
+![Original data model in SDMX 2.1](img/MesDsd_MA-1_2.1_after.svg)
 
 ### MA-2: make a new cross domain code available in my DSD
 
 xxx
 
+![Expected outcome MA-2](img/MesDsd.svg)
+
 ### MA-3: add a new domain code to an existing cross-domain code list
 
 xxx
 
+![Expected outcome MA-3](img/MesDsd.svg)
+
 ### DP-1 / DC-1: map new codes to reporting / collection system
 
 xxx
+
+![Expected outcome DP-1 / DC-1](img/MesDsd.svg)
 
 ## Recommended implementation approach
 

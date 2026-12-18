@@ -1,0 +1,5 @@
+digraph Workflow_MA1_21 { rankdir=LR;
+
+UpdateCodeList -> UpdateConceptScheme -> UpdateDataStructureDefinition -> MapToSystems;
+
+}

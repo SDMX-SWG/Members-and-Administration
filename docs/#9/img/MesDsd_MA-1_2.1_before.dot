@@ -1,0 +1,66 @@
+digraph MesDsd { rankdir=LR;
+
+
+"SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":REF_AREA -> "SDMX:CL_AREA(2.0.1)";
+"SDMXSWG.EXAMPLES:MES(1.0.0)":FREQ -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":FREQ [label="2.0.0"];
+"SDMXSWG.EXAMPLES:MES(1.0.0)":REF_AREA -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":REF_AREA [label="2.0.0"];
+"SDMXSWG.EXAMPLES:MES(1.0.0)":TIME_PERIOD -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":TIME_PERIOD [label="2.0.0"];
+"SDMXSWG.EXAMPLES:MES(1.0.0)":OBS_VALUE -> "SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)":OBS_VALUE [label="2.0.0"];
+"SDMXSWG.EXAMPLES:MES(1.0.0)":STO -> "SDMXSWG.EXAMPLES:MES_CONCEPTS(1.0.0)":STO [label="1.0.0"];
+"SDMXSWG.EXAMPLES:MES_CONCEPTS(1.0.0)":STO -> "SDMXSWG.EXAMPLES:CL_STO(1.0.0)";
+
+"SDMX:CROSS_DOMAIN_CONCEPTS(2.0.0)" [
+    shape=Mrecord,
+    label="Concept Scheme
+        ||{SDMX|CROSS_DOMAIN_CONCEPTS|(2.0.0)}
+        ||<FREQ> FREQ \nFrequency \nSDMX:CL_FREQ(2.1.0)
+        |<REF_AREA> REF_AREA \nReference area \nSDMX:CL_AREA(2.0.1)
+        |<TIME_PERIOD> TIME_PERIOD \nTime period \nObservationalTimePeriod
+        |<OBS_VALUE> OBS_VALUE \nObservation value \nDouble
+    "
+];
+
+"SDMX:CL_AREA(2.0.1)" [
+    shape=Mrecord,
+    label="Code List
+        ||{SDMX|CL_AREA|(2.0.1)}
+        ||{_T|World}
+        |{AT|Austria}
+        |{JP|Japan}
+        |{NZ|New Zealand}
+    "
+];
+
+
+"SDMXSWG.EXAMPLES:MES_CONCEPTS(1.0.0)" [
+    shape=Mrecord,
+    label="Concept Scheme
+        ||{SDMXSWG.EXAMPLES|MES_CONCEPTS|(1.0.0)}
+        ||<STO> STO \nStocks, transactions, other flows \nSDMXSWG.EXAMPLES:CL_STO(1.0.0)
+    "
+];
+
+"SDMXSWG.EXAMPLES:CL_STO(1.0.0)" [
+    shape=Mrecord,
+    label="Code List
+        ||{SDMXSWG.EXAMPLES|CL_STO|(1.0.0)}
+        ||{B1GQ|Gross domestic product at market prices}
+        |{D11|Wages and salaries}
+        |{P3|Final consumption expenditure}
+    "
+];
+
+"SDMXSWG.EXAMPLES:MES(1.0.0)" [
+    shape=Mrecord,
+    label="Data Structure Definition
+        ||{SDMXSWG.EXAMPLES|MES|(1.0.0)}
+        ||{<FREQ> Dim - FREQ}
+        |{<REF_AREA> Dim - REF_AREA}
+        |{<STO> Dim - STO}
+        |{<TIME_PERIOD> Dim - TIME_PERIOD}
+        |{<OBS_VALUE> Mea - OBS_VALUE}
+        |{<UNIT_MEASURE> Att(obs) - UNIT_MEASURE}
+    "
+];
+
+}
